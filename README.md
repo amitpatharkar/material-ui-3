@@ -2,6 +2,8 @@
 
 An agent skill for designing and building interfaces that follow Google's Material Design 3 and M3 Expressive, for Jetpack Compose, MDC-Android, Flutter and the web.
 
+**Up to date as of December 2026**, based on the latest Material Design 3 and M3 Expressive guidance at that time.
+
 A detector script scans your project first, so only the guidance that applies gets loaded.
 
 ## Before and after

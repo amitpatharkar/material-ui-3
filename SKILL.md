@@ -5,7 +5,7 @@ description: Design or build UI that follows Google's Material Design 3 (M3) and
 
 # Material Design 3
 
-Every reference file is an own-words summary of the pages on m3.material.io: Foundations, Styles, Components (overview, specs, guidelines and accessibility tabs) and Develop. Only use what the files say. If something isn't covered, say so; don't make up Material values.
+Every reference file is an own-words summary of the pages on m3.material.io as of December 2026: Foundations, Styles, Components (overview, specs, guidelines and accessibility tabs) and Develop. Only use what the files say. If something isn't covered, say so; don't make up Material values.
 
 ## Step 1: Work out what applies (always do this first)
 
