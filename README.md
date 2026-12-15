@@ -1,0 +1,33 @@
+# Material UI 3
+
+An agent skill for designing and building interfaces that follow Google's Material Design 3 and M3 Expressive, for Jetpack Compose, MDC-Android, Flutter and the web.
+
+A detector script scans your project first, so only the guidance that applies gets loaded.
+
+## What's inside
+
+- `SKILL.md`: the workflow (detect, design, review)
+- `references/`: summaries covering foundations, styles, components and platforms, including Wear OS and XR
+- `scripts/detect_features.py`: finds which references a project needs
+
+The token value tables on the Material site are not included, so some exact values are missing. `SKILL.md` lists the gaps.
+
+## Use it
+
+Copy this folder into the skills directory of any AI coding agent that supports `SKILL.md` files. The reference files also work as plain documentation.
+
+To run the detector yourself:
+
+```bash
+python3 scripts/detect_features.py path/to/project --text "what you want to build"
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Write guidance in your own words; don't paste text or images from the Material site. Contributions are released under the same CC0 dedication.
+
+## License
+
+[CC0 1.0](LICENSE): public domain dedication. Use it for anything, no credit needed.
+
+This covers the work in this repository only. The underlying guidelines belong to Google. Material Design and related names are trademarks of Google LLC. This is an unofficial project, not affiliated with or endorsed by Google, and not related to the MUI (Material UI) React library.
